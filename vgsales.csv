@@ -1,0 +1,251 @@
+Rank,Name,Platform,Year,Genre,Publisher,NA_Sales,EU_Sales,JP_Sales,Other_Sales,Global_Sales
+1,Wii Sports,Wii,2006,Sports,Nintendo,41.49,29.02,3.77,8.46,82.74
+2,Super Mario Bros.,NES,1985,Platform,Nintendo,29.08,3.58,6.81,0.77,40.24
+3,Mario Kart Wii,Wii,2008,Racing,Nintendo,15.85,12.88,3.79,3.31,35.82
+4,Wii Sports Resort,Wii,2009,Sports,Nintendo,15.75,11.01,3.28,2.96,33.00
+5,Pokemon Red/Pokemon Blue,GB,1996,Role-Playing,Nintendo,11.27,8.89,10.22,1.00,31.37
+6,Tetris,GB,1989,Puzzle,Nintendo,23.20,2.26,4.22,0.58,30.26
+7,New Super Mario Bros.,DS,2006,Platform,Nintendo,11.38,9.23,6.50,2.90,30.01
+8,Wii Play,Wii,2006,Misc,Nintendo,14.03,9.20,2.93,2.85,29.02
+9,New Super Mario Bros. Wii,Wii,2009,Platform,Nintendo,14.59,7.06,4.70,2.26,28.62
+10,Duck Hunt,NES,1984,Shooter,Nintendo,26.93,0.63,0.28,0.47,28.31
+11,Nintendogs,DS,2005,Simulation,Nintendo,9.07,11.00,1.93,2.75,24.76
+12,Mario Kart DS,DS,2005,Racing,Nintendo,9.81,7.57,4.13,1.92,23.42
+13,Pokemon Gold/Pokemon Silver,GB,1999,Role-Playing,Nintendo,9.00,6.18,7.20,0.71,23.10
+14,Wii Fit,Wii,2007,Sports,Nintendo,8.94,8.03,3.60,2.15,22.72
+15,Wii Fit Plus,Wii,2009,Sports,Nintendo,9.09,8.59,2.53,1.79,22.00
+16,Kinect Adventures!,X360,2010,Misc,Microsoft Game Studios,14.97,4.94,0.24,1.67,21.82
+17,Grand Theft Auto V,PS3,2013,Action,Take-Two Interactive,7.01,9.27,0.97,4.14,21.40
+18,Grand Theft Auto: San Andreas,PS2,2004,Action,Take-Two Interactive,9.43,0.40,0.41,10.57,20.81
+19,Super Mario World,SNES,1990,Platform,Nintendo,12.78,3.75,3.54,0.55,20.61
+20,Brain Age: Train Your Brain in Minutes a Day,DS,2005,Misc,Nintendo,4.75,9.26,4.16,2.05,20.22
+21,Pokemon Diamond/Pokemon Pearl,DS,2006,Role-Playing,Nintendo,6.42,4.52,6.04,1.37,18.36
+22,Super Mario Land,GB,1989,Platform,Nintendo,10.83,2.71,4.18,0.42,18.14
+23,Super Mario Bros. 3,NES,1988,Platform,Nintendo,9.54,3.44,3.84,0.46,17.28
+24,Grand Theft Auto V,X360,2013,Action,Take-Two Interactive,9.63,5.31,0.06,1.38,16.38
+25,Grand Theft Auto: Vice City,PS2,2002,Action,Take-Two Interactive,8.41,5.49,0.47,1.78,16.15
+26,Pokemon Ruby/Pokemon Sapphire,GBA,2002,Role-Playing,Nintendo,6.06,3.90,5.38,0.50,15.85
+27,Pokemon Black/Pokemon White,DS,2010,Role-Playing,Nintendo,5.57,3.28,5.65,0.82,15.32
+28,Brain Age 2: More Training in Minutes a Day,DS,2005,Puzzle,Nintendo,3.44,5.33,5.35,1.18,15.30
+29,Gran Turismo 3: A-Spec,PS2,2001,Racing,Sony Computer Entertainment,6.85,5.09,1.87,1.16,14.98
+30,Call of Duty: Modern Warfare 3,X360,2011,Shooter,Activision,9.03,4.28,0.13,1.32,14.76
+31,Pokemon FireRed/Pokemon LeafGreen,GBA,2004,Role-Playing,Nintendo,4.34,2.65,3.15,0.35,10.49
+32,Call of Duty: Black Ops,X360,2010,Shooter,Activision,9.67,3.73,0.11,1.13,14.64
+33,Call of Duty: Black Ops 3,PS4,2015,Shooter,Activision,6.18,6.05,0.41,2.44,15.09
+34,Call of Duty: Black Ops II,X360,2012,Shooter,Activision,8.25,4.35,0.07,1.12,13.79
+35,Pokemon X/Pokemon Y,3DS,2013,Role-Playing,Nintendo,5.35,4.51,4.35,1.26,15.48
+36,Call of Duty: Modern Warfare 2,X360,2009,Shooter,Activision,8.52,3.63,0.08,1.29,13.51
+37,Call of Duty: Ghosts,X360,2013,Shooter,Activision,6.43,2.93,0.07,0.77,10.20
+38,Pokemon Omega Ruby/Pokemon Alpha Sapphire,3DS,2014,Role-Playing,Nintendo,4.57,3.18,3.08,0.81,11.64
+39,Halo 3,X360,2007,Shooter,Microsoft Game Studios,7.97,2.83,0.13,1.22,12.14
+40,Minecraft,X360,2013,Misc,Microsoft Game Studios,4.67,3.00,0.11,1.04,8.82
+41,FIFA 16,PS4,2015,Sports,Electronic Arts,1.12,6.12,0.06,1.28,8.57
+42,FIFA 17,PS4,2016,Sports,Electronic Arts,1.07,6.32,0.05,1.20,8.64
+43,Halo: Reach,X360,2010,Shooter,Microsoft Game Studios,6.65,2.44,0.08,0.76,9.93
+44,Halo 4,X360,2012,Shooter,Microsoft Game Studios,6.19,2.08,0.06,0.66,8.99
+45,The Elder Scrolls V: Skyrim,X360,2011,Role-Playing,Bethesda Softworks,5.67,2.62,0.08,0.71,9.07
+46,Call of Duty: World at War,X360,2008,Shooter,Activision,5.81,2.35,0.07,0.67,8.89
+47,Animal Crossing: Wild World,DS,2005,Simulation,Nintendo,2.52,3.38,4.53,0.60,11.04
+48,Uncharted 3: Drake's Deception,PS3,2011,Action,Sony Computer Entertainment,2.80,2.96,0.40,1.35,7.51
+49,FIFA 15,PS4,2014,Sports,Electronic Arts,0.89,5.05,0.05,0.96,6.95
+50,The Last of Us,PS3,2013,Action,Sony Computer Entertainment,2.94,2.66,0.37,1.16,7.14
+51,Super Smash Bros. Brawl,Wii,2008,Fighting,Nintendo,6.75,2.61,2.66,1.03,13.04
+52,Gran Turismo 4,PS2,2004,Racing,Sony Computer Entertainment,3.01,0.01,1.10,3.03,7.15
+53,Assassin's Creed III,X360,2012,Action,Ubisoft,4.76,2.39,0.07,0.77,7.99
+54,Assassin's Creed II,X360,2009,Action,Ubisoft,4.00,2.47,0.05,0.68,7.20
+55,Grand Theft Auto IV,X360,2008,Action,Take-Two Interactive,6.76,4.76,0.14,1.03,12.68
+56,Final Fantasy VII,PS,1997,Role-Playing,Sony Computer Entertainment,3.01,2.47,3.28,0.96,9.72
+57,Final Fantasy X,PS2,2001,Role-Playing,Sony Computer Entertainment,2.95,1.96,2.35,0.77,8.03
+58,Mario Party DS,DS,2007,Misc,Nintendo,4.23,1.99,1.93,0.64,8.79
+59,Mario Party 8,Wii,2007,Misc,Nintendo,4.51,1.81,1.77,0.56,8.66
+60,Spider-Man: The Movie,PS2,2002,Action,Activision,4.09,1.94,0.00,0.65,6.68
+61,Star Wars Battlefront (2015),PS4,2015,Shooter,Electronic Arts,3.16,3.20,0.13,0.87,7.35
+62,The Legend of Zelda: Ocarina of Time,N64,1998,Action,Nintendo,4.10,1.89,1.45,0.49,7.93
+63,The Legend of Zelda: Twilight Princess,Wii,2006,Action,Nintendo,3.83,2.19,0.60,0.62,7.24
+64,Red Dead Redemption,X360,2010,Action,Take-Two Interactive,4.21,2.12,0.09,0.57,6.99
+65,Super Mario Galaxy,Wii,2007,Platform,Nintendo,6.16,3.44,1.01,0.99,11.59
+66,Super Mario Galaxy 2,Wii,2010,Platform,Nintendo,4.18,2.25,1.00,0.69,8.12
+67,FIFA 14,PS3,2013,Sports,Electronic Arts,0.69,4.59,0.06,0.95,6.29
+68,FIFA 13,PS3,2012,Sports,Electronic Arts,0.71,4.31,0.07,0.91,6.00
+69,Donkey Kong Country,SNES,1994,Platform,Nintendo,4.36,1.71,3.00,0.33,9.40
+70,Super Mario 64,N64,1996,Platform,Nintendo,6.91,2.85,1.91,0.44,11.91
+71,Pokemon Stadium,N64,1998,Strategy,Nintendo,3.37,1.08,1.37,0.24,6.06
+72,GoldenEye 007,N64,1997,Shooter,Nintendo,5.08,2.55,0.13,0.30,8.06
+73,Sonic the Hedgehog 2,GEN,1992,Platform,Sega,4.47,1.24,0.18,0.22,6.11
+74,Crash Bandicoot 2: Cortex Strikes Back,PS,1997,Platform,Sony Computer Entertainment,3.12,1.89,1.27,0.54,6.82
+75,Crash Bandicoot 3: Warped,PS,1998,Platform,Sony Computer Entertainment,3.11,1.80,1.12,0.49,6.52
+76,Crash Bandicoot,PS,1996,Platform,Sony Computer Entertainment,3.15,1.98,0.84,0.68,6.65
+77,Need for Speed: Most Wanted,PS2,2005,Racing,Electronic Arts,2.14,2.54,0.04,0.74,5.46
+78,Need for Speed Underground,PS2,2003,Racing,Electronic Arts,2.58,2.17,0.07,0.64,5.46
+79,Tomb Raider II,PS,1997,Action,Eidos Interactive,2.50,2.65,0.26,0.58,5.99
+80,Resident Evil 5,X360,2009,Action,Capcom,2.69,1.52,0.04,0.39,4.64
+81,Resident Evil 2,PS,1998,Action,Capcom,1.81,0.88,1.28,0.39,4.36
+82,Mortal Kombat II,SNES,1994,Fighting,Acclaim Entertainment,2.10,0.70,0.00,0.18,2.98
+83,Street Fighter II: The World Warrior,SNES,1992,Fighting,Capcom,2.47,0.83,2.88,0.24,6.42
+84,Tekken 3,PS,1998,Fighting,Namco Bandai Games,3.28,1.97,1.37,0.66,7.28
+85,Tekken 2,PS,1996,Fighting,Namco Bandai Games,2.64,1.68,1.73,0.52,6.57
+86,Madden NFL 2003,PS2,2002,Sports,Electronic Arts,3.68,0.27,0.00,0.20,4.15
+87,Madden NFL 2004,PS2,2003,Sports,Electronic Arts,3.73,0.24,0.00,0.17,4.14
+88,Madden NFL 06,PS2,2005,Sports,Electronic Arts,3.65,0.27,0.00,0.18,4.10
+89,Madden NFL 07,PS2,2006,Sports,Electronic Arts,3.16,0.24,0.00,0.15,3.55
+90,NBA 2K14,PS4,2013,Sports,Take-Two Interactive,2.88,0.47,0.02,0.38,3.76
+91,NBA 2K16,PS4,2015,Sports,Take-Two Interactive,3.10,0.72,0.02,0.41,4.25
+92,NBA 2K17,PS4,2016,Sports,Take-Two Interactive,3.03,0.72,0.02,0.40,4.17
+93,The Sims,PC,2000,Simulation,Electronic Arts,3.66,3.19,0.16,1.00,8.01
+94,The Sims 2,PC,2004,Simulation,Electronic Arts,2.73,3.27,0.13,0.85,6.98
+95,The Sims 3,PC,2009,Simulation,Electronic Arts,0.98,4.88,0.10,0.97,6.93
+96,World of Warcraft,PC,2004,Role-Playing,Activision,4.34,2.99,0.00,0.69,8.02
+97,Diablo III,PC,2012,Role-Playing,Activision,1.65,3.22,0.05,0.84,5.76
+98,StarCraft,PC,1998,Strategy,Activision,1.97,1.66,0.35,0.40,4.38
+99,StarCraft II: Wings of Liberty,PC,2010,Strategy,Activision,0.91,1.74,0.14,0.38,3.17
+100,Half-Life 2,PC,2004,Shooter,Valve Software,1.21,2.19,0.00,0.35,3.75
+101,Portal 2,PC,2011,Puzzle,Valve Software,0.49,1.26,0.00,0.18,1.93
+102,Counter-Strike,PC,2000,Shooter,Valve Software,1.26,1.48,0.04,0.25,3.03
+103,Left 4 Dead,X360,2008,Shooter,Electronic Arts,2.04,0.65,0.03,0.17,2.89
+104,Left 4 Dead 2,X360,2009,Shooter,Electronic Arts,2.50,0.72,0.02,0.18,3.42
+105,Dragon Age: Origins,X360,2009,Role-Playing,Electronic Arts,1.89,1.09,0.00,0.25,3.23
+106,Mass Effect 2,X360,2010,Role-Playing,Electronic Arts,2.54,1.36,0.04,0.32,4.26
+107,Mass Effect 3,X360,2012,Role-Playing,Electronic Arts,2.45,1.11,0.03,0.28,3.87
+108,Battlefield 3,X360,2011,Shooter,Electronic Arts,4.44,2.39,0.06,0.69,7.58
+109,Battlefield 4,PS4,2013,Shooter,Electronic Arts,1.98,2.19,0.08,0.67,4.93
+110,Battlefield 1,PS4,2016,Shooter,Electronic Arts,2.15,2.72,0.07,0.75,5.69
+111,Destiny,PS4,2014,Shooter,Activision,3.54,1.91,0.13,0.64,6.22
+112,Destiny,X360,2014,Shooter,Activision,2.34,0.83,0.02,0.26,3.45
+113,Watch Dogs,PS4,2014,Action,Ubisoft,2.42,2.26,0.09,0.71,5.48
+114,Far Cry 3,X360,2012,Shooter,Ubisoft,2.36,1.68,0.02,0.43,4.49
+115,Far Cry 4,PS4,2014,Shooter,Ubisoft,1.68,2.14,0.06,0.56,4.44
+116,Tom Clancy's The Division,PS4,2016,Shooter,Ubisoft,2.00,2.54,0.10,0.68,5.32
+117,Just Dance 2017,Wii,2016,Misc,Ubisoft,1.64,1.15,0.00,0.31,3.10
+118,Just Dance 3,Wii,2011,Misc,Ubisoft,4.37,2.49,0.00,0.79,7.65
+119,Just Dance 4,Wii,2012,Misc,Ubisoft,3.39,1.96,0.00,0.62,5.97
+120,Just Dance 2014,Wii,2013,Misc,Ubisoft,2.19,1.75,0.00,0.49,4.43
+121,Lego Star Wars: The Complete Saga,Wii,2007,Action,LucasArts,3.04,1.98,0.02,0.52,5.56
+122,Lego Batman: The Videogame,Wii,2008,Action,Warner Bros. Interactive Entertainment,2.52,1.62,0.01,0.42,4.57
+123,Lego Indiana Jones: The Original Adventures,Wii,2008,Action,LucasArts,2.00,1.49,0.01,0.39,3.89
+124,Spyro the Dragon,PS,1998,Platform,Sony Computer Entertainment,2.46,1.51,0.32,0.44,4.73
+125,Spyro 2: Ripto's Rage!,PS,1999,Platform,Sony Computer Entertainment,2.11,1.30,0.16,0.39,3.96
+126,Rayman 2: The Great Escape,N64,1999,Platform,Ubisoft,0.86,0.54,0.00,0.12,1.52
+127,Ratchet & Clank,PS2,2002,Platform,Sony Computer Entertainment,1.53,0.82,0.33,0.24,2.92
+128,Ratchet & Clank: Up Your Arsenal,PS2,2004,Platform,Sony Computer Entertainment,1.19,0.63,0.22,0.18,2.22
+129,Jak and Daxter: The Precursor Legacy,PS2,2001,Platform,Sony Computer Entertainment,1.75,0.72,0.16,0.21,2.84
+130,Jak II,PS2,2003,Platform,Sony Computer Entertainment,1.24,0.51,0.10,0.14,1.99
+131,Sly Cooper and the Thievius Raccoonus,PS2,2002,Platform,Sony Computer Entertainment,1.02,0.41,0.05,0.11,1.59
+132,Kingdom Hearts,PS2,2002,Role-Playing,Sony Computer Entertainment,3.12,0.73,1.44,0.27,5.56
+133,Kingdom Hearts II,PS2,2005,Role-Playing,Sony Computer Entertainment,2.35,0.72,1.18,0.25,4.50
+134,Dragon Quest VIII: Journey of the Cursed King,PS2,2004,Role-Playing,Square Enix,0.67,0.56,3.53,0.15,4.91
+135,Dragon Quest IX: Sentinels of the Starry Skies,DS,2009,Role-Playing,Square Enix,0.79,0.36,4.18,0.11,5.44
+136,Final Fantasy XII,PS2,2006,Role-Playing,Square Enix,1.76,0.93,2.32,0.32,5.33
+137,Final Fantasy XIII,PS3,2009,Role-Playing,Square Enix,1.82,0.93,1.85,0.39,4.99
+138,Metal Gear Solid,PS,1998,Action,Konami Digital Entertainment,2.75,1.21,1.08,0.44,5.48
+139,Metal Gear Solid 2: Sons of Liberty,PS2,2001,Action,Konami Digital Entertainment,2.64,1.43,0.71,0.37,5.15
+140,Metal Gear Solid 3: Snake Eater,PS2,2004,Action,Konami Digital Entertainment,1.69,0.92,0.79,0.28,3.68
+141,Metal Gear Solid 4: Guns of the Patriots,PS3,2008,Action,Konami Digital Entertainment,2.24,1.39,0.75,0.48,4.86
+142,Metal Gear Solid V: The Phantom Pain,PS4,2015,Action,Konami Digital Entertainment,1.50,1.85,0.68,0.55,4.58
+143,Devil May Cry,PS2,2001,Action,Capcom,1.35,0.64,0.43,0.18,2.60
+144,Devil May Cry 4,PS3,2008,Action,Capcom,0.77,0.49,0.34,0.17,1.77
+145,Resident Evil 4,PS2,2005,Action,Capcom,1.52,0.59,0.41,0.18,2.70
+146,Resident Evil 6,PS3,2012,Action,Capcom,1.17,0.86,0.60,0.35,2.98
+147,Monster Hunter Freedom Unite,PSP,2008,Role-Playing,Capcom,0.30,0.15,3.41,0.05,3.91
+148,Monster Hunter 4 Ultimate,3DS,2014,Role-Playing,Capcom,0.64,0.46,2.67,0.17,3.94
+149,Dead Rising,X360,2006,Action,Capcom,0.94,0.47,0.21,0.12,1.74
+150,Pro Evolution Soccer 2008,PS2,2007,Sports,Konami Digital Entertainment,0.12,2.46,0.09,1.08,3.75
+151,Pro Evolution Soccer 2009,PS2,2008,Sports,Konami Digital Entertainment,0.10,1.85,0.06,0.82,2.83
+152,Need for Speed Carbon,PS2,2006,Racing,Electronic Arts,1.29,1.80,0.04,0.52,3.65
+153,Need for Speed: Hot Pursuit,PS3,2010,Racing,Electronic Arts,0.74,1.40,0.03,0.42,2.59
+154,Burnout 3: Takedown,PS2,2004,Racing,Electronic Arts,1.35,0.89,0.15,0.25,2.64
+155,SSX Tricky,PS2,2001,Sports,Electronic Arts,1.72,0.85,0.13,0.23,2.93
+156,Madden NFL 08,PS2,2007,Sports,Electronic Arts,2.70,0.20,0.00,0.12,3.02
+157,Madden NFL 09,PS2,2008,Sports,Electronic Arts,1.91,0.14,0.00,0.08,2.13
+158,NHL 07,PS2,2006,Sports,Electronic Arts,0.63,0.42,0.00,0.11,1.16
+159,NHL 08,PS2,2007,Sports,Electronic Arts,0.55,0.36,0.00,0.09,1.00
+160,Tiger Woods PGA Tour 06,PS2,2005,Sports,Electronic Arts,1.36,0.65,0.00,0.17,2.18
+161,WWE SmackDown vs. Raw 2006,PS2,2005,Fighting,THQ,1.95,1.01,0.10,0.28,3.34
+162,WWE SmackDown vs. Raw 2007,PS2,2006,Fighting,THQ,1.68,0.82,0.07,0.23,2.80
+163,Guitar Hero III: Legends of Rock,Wii,2007,Misc,Activision,3.87,0.98,0.00,0.36,5.21
+164,Guitar Hero World Tour,Wii,2008,Misc,Activision,2.13,0.69,0.00,0.24,3.06
+165,Rock Band,X360,2007,Misc,Electronic Arts,1.83,0.35,0.00,0.11,2.29
+166,Rock Band 2,X360,2008,Misc,Electronic Arts,2.31,0.36,0.00,0.12,2.79
+167,Tony Hawk's Pro Skater 2,PS,2000,Sports,Activision,2.82,1.63,0.10,0.44,4.99
+168,Tony Hawk's Pro Skater 3,PS2,2001,Sports,Activision,2.81,1.24,0.10,0.33,4.48
+169,Tony Hawk's Pro Skater 4,PS2,2002,Sports,Activision,2.20,0.91,0.07,0.24,3.42
+170,Tony Hawk's Underground,PS2,2003,Sports,Activision,1.84,0.74,0.05,0.19,2.82
+171,Borderlands,X360,2009,Shooter,Take-Two Interactive,2.22,0.83,0.02,0.22,3.29
+172,Borderlands 2,X360,2012,Shooter,Take-Two Interactive,2.54,0.88,0.02,0.24,3.68
+173,BioShock,X360,2007,Shooter,Take-Two Interactive,1.77,0.65,0.02,0.17,2.61
+174,BioShock Infinite,X360,2013,Shooter,Take-Two Interactive,1.62,0.72,0.02,0.19,2.55
+175,NBA 2K12,X360,2011,Sports,Take-Two Interactive,2.45,0.34,0.01,0.13,2.93
+176,NBA 2K13,X360,2012,Sports,Take-Two Interactive,2.72,0.40,0.01,0.15,3.28
+177,Fallout 3,X360,2008,Role-Playing,Bethesda Softworks,2.96,1.44,0.04,0.38,4.82
+178,Fallout 4,PS4,2015,Role-Playing,Bethesda Softworks,3.10,2.56,0.11,0.81,6.58
+179,The Elder Scrolls V: Skyrim,PS3,2011,Role-Playing,Bethesda Softworks,2.95,2.30,0.21,0.67,6.13
+180,The Elder Scrolls IV: Oblivion,X360,2006,Role-Playing,Bethesda Softworks,2.18,1.19,0.02,0.29,3.68
+181,DOOM,PS4,2016,Shooter,Bethesda Softworks,0.68,0.98,0.03,0.26,1.95
+182,Wolfenstein: The New Order,PS4,2014,Shooter,Bethesda Softworks,0.54,0.76,0.02,0.20,1.52
+183,Dark Souls,PS3,2011,Role-Playing,Namco Bandai Games,0.66,0.71,0.97,0.20,2.54
+184,Dark Souls II,PS3,2014,Role-Playing,Namco Bandai Games,0.43,0.50,0.48,0.14,1.55
+185,Dark Souls III,PS4,2016,Role-Playing,Namco Bandai Games,0.82,1.17,0.36,0.35,2.70
+186,Tales of Symphonia,GC,2003,Role-Playing,Namco Bandai Games,0.48,0.24,0.52,0.07,1.31
+187,Tales of Vesperia,X360,2008,Role-Playing,Namco Bandai Games,0.38,0.13,0.36,0.05,0.92
+188,Naruto: Ultimate Ninja Storm,PS3,2008,Fighting,Namco Bandai Games,0.52,0.36,0.28,0.13,1.29
+189,Dragon Ball Z: Budokai 3,PS2,2004,Fighting,Atari,1.05,0.74,0.46,0.21,2.46
+190,Dragon Ball Z: Budokai Tenkaichi 3,Wii,2007,Fighting,Atari,0.72,0.78,0.32,0.21,2.03
+191,Sonic Adventure 2,DC,2001,Platform,Sega,0.93,0.36,0.30,0.10,1.69
+192,Sonic Heroes,PS2,2003,Platform,Sega,0.99,0.56,0.23,0.16,1.94
+193,Sonic Unleashed,Wii,2008,Platform,Sega,0.60,0.42,0.08,0.11,1.21
+194,Sonic Colors,Wii,2010,Platform,Sega,0.83,0.44,0.08,0.13,1.48
+195,Sonic Generations,PS3,2011,Platform,Sega,0.40,0.36,0.06,0.10,0.92
+196,Persona 4,PS2,2008,Role-Playing,Atlus,0.29,0.15,0.58,0.04,1.06
+197,Persona 5,PS4,2016,Role-Playing,Atlus,0.54,0.43,0.55,0.15,1.67
+198,Shin Megami Tensei: Persona 3,PS2,2006,Role-Playing,Atlus,0.33,0.11,0.31,0.03,0.78
+199,Catherine,PS3,2011,Puzzle,Atlus,0.29,0.16,0.28,0.07,0.80
+200,Ni no Kuni: Wrath of the White Witch,PS3,2011,Role-Playing,Namco Bandai Games,0.41,0.56,0.66,0.16,1.79
+201,LittleBigPlanet,PS3,2008,Platform,Sony Computer Entertainment,1.97,2.01,0.12,0.55,4.65
+202,LittleBigPlanet 2,PS3,2011,Platform,Sony Computer Entertainment,1.15,0.94,0.05,0.29,2.43
+203,Infamous,PS3,2009,Action,Sony Computer Entertainment,1.09,0.62,0.03,0.18,1.92
+204,Infamous 2,PS3,2011,Action,Sony Computer Entertainment,0.93,0.56,0.03,0.17,1.69
+205,God of War,PS2,2005,Action,Sony Computer Entertainment,2.70,1.18,0.17,0.41,4.46
+206,God of War II,PS2,2007,Action,Sony Computer Entertainment,2.27,1.05,0.14,0.35,3.81
+207,God of War III,PS3,2010,Action,Sony Computer Entertainment,2.05,1.34,0.19,0.51,4.09
+208,Uncharted: Drake's Fortune,PS3,2007,Action,Sony Computer Entertainment,1.92,1.27,0.05,0.38,3.62
+209,Uncharted 2: Among Thieves,PS3,2009,Action,Sony Computer Entertainment,2.78,2.36,0.18,0.74,6.06
+210,Uncharted 4: A Thief's End,PS4,2016,Action,Sony Computer Entertainment,4.37,3.68,0.30,1.21,9.56
+211,Gran Turismo 5,PS3,2010,Racing,Sony Computer Entertainment,2.96,4.58,0.81,1.43,9.78
+212,Gran Turismo 6,PS3,2013,Racing,Sony Computer Entertainment,0.55,1.58,0.43,0.51,3.07
+213,MLB The Show 16,PS4,2016,Sports,Sony Computer Entertainment,0.93,0.04,0.00,0.05,1.02
+214,Horizon Zero Dawn,PS4,2017,Action,Sony Computer Entertainment,2.25,2.85,0.24,0.80,6.14
+215,Spider-Man,PS4,2018,Action,Sony Computer Entertainment,4.25,3.85,0.35,1.18,9.63
+216,Days Gone,PS4,2019,Action,Sony Computer Entertainment,1.15,1.45,0.18,0.42,3.20
+217,Ghost of Tsushima,PS4,2020,Action,Sony Computer Entertainment,2.05,2.15,0.85,0.65,5.70
+218,The Witcher 3: Wild Hunt,PS4,2015,Role-Playing,CD Projekt,1.98,2.65,0.12,0.75,5.50
+219,Cyberpunk 2077,PS4,2020,Role-Playing,CD Projekt,1.85,2.25,0.08,0.62,4.80
+220,Animal Crossing: New Horizons,DS,2020,Simulation,Nintendo,5.45,4.82,7.25,1.68,19.20
+221,Super Smash Bros. Ultimate,DS,2018,Fighting,Nintendo,8.25,4.35,4.85,1.35,18.80
+222,Mario Kart 8 Deluxe,DS,2017,Racing,Nintendo,9.85,6.25,3.45,2.15,21.70
+223,The Legend of Zelda: Breath of the Wild,DS,2017,Action,Nintendo,6.85,4.55,2.05,1.35,14.80
+224,Pokemon Sword/Pokemon Shield,3DS,2019,Role-Playing,Nintendo,6.25,4.85,4.15,1.25,16.50
+225,Super Mario Odyssey,DS,2017,Platform,Nintendo,7.15,4.25,2.35,1.45,15.20
+226,Splatoon 2,DS,2017,Shooter,Nintendo,2.45,1.85,3.65,0.55,8.50
+227,Fire Emblem: Three Houses,DS,2019,Strategy,Nintendo,1.85,1.45,0.95,0.45,4.70
+228,Luigi's Mansion 3,DS,2019,Action,Nintendo,2.15,1.85,0.75,0.55,5.30
+229,Ring Fit Adventure,DS,2019,Sports,Nintendo,1.25,1.85,2.45,0.65,6.20
+230,Doom Eternal,PS4,2020,Shooter,Bethesda Softworks,0.95,1.25,0.05,0.35,2.60
+231,Sekiro: Shadows Die Twice,PS4,2019,Action,Activision,1.25,1.15,0.45,0.35,3.20
+232,Resident Evil 2,PS4,2019,Action,Capcom,1.85,1.65,0.55,0.45,4.50
+233,Resident Evil 3,PS4,2020,Action,Capcom,0.95,0.85,0.25,0.25,2.30
+234,Monster Hunter: World,PS4,2018,Role-Playing,Capcom,2.45,2.25,2.15,0.75,7.60
+235,Devil May Cry 5,PS4,2019,Action,Capcom,0.75,0.65,0.35,0.25,2.00
+236,Assassin's Creed Odyssey,PS4,2018,Action,Ubisoft,1.45,2.15,0.08,0.62,4.30
+237,Assassin's Creed Valhalla,PS4,2020,Action,Ubisoft,1.25,1.95,0.06,0.54,3.80
+238,Far Cry 5,PS4,2018,Shooter,Ubisoft,1.65,2.05,0.05,0.55,4.30
+239,Tom Clancy's Ghost Recon Breakpoint,PS4,2019,Shooter,Ubisoft,0.55,0.75,0.02,0.18,1.50
+240,Red Dead Redemption 2,PS4,2018,Action,Take-Two Interactive,5.25,4.85,0.35,1.35,11.80
+241,NBA 2K20,PS4,2019,Sports,Take-Two Interactive,2.85,0.65,0.02,0.38,3.90
+242,Borderlands 3,PS4,2019,Shooter,Take-Two Interactive,1.75,1.45,0.08,0.42,3.70
+243,Final Fantasy XV,PS4,2016,Role-Playing,Square Enix,1.65,1.25,1.05,0.45,4.40
+244,Final Fantasy VII Remake,PS4,2020,Role-Playing,Square Enix,1.45,1.15,0.85,0.35,3.80
+245,Kingdom Hearts III,PS4,2019,Role-Playing,Square Enix,1.85,1.35,0.95,0.45,4.60
+246,Dragon Quest XI,PS4,2017,Role-Playing,Square Enix,0.45,0.35,2.15,0.15,3.10
+247,Crash Bandicoot N. Sane Trilogy,PS4,2017,Platform,Activision,1.85,2.15,0.12,0.58,4.70
+248,Spyro Reignited Trilogy,PS4,2018,Platform,Activision,1.25,1.45,0.05,0.35,3.10
+249,Call of Duty: WWII,PS4,2017,Shooter,Activision,5.85,4.25,0.15,1.25,11.50
+250,Call of Duty: Modern Warfare,PS4,2019,Shooter,Activision,6.25,5.15,0.18,1.42,13.00

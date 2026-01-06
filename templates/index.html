@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Video Game Sales Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="logo">🎮</span>
+            <span class="brand-text">GameStats</span>
+        </div>
+        <div class="nav-links">
+            <a href="/" class="nav-link active">Home</a>
+            <a href="/stats" class="nav-link">Statistics</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Stats -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Video Game Sales Dashboard</h1>
+            <p>Explore historical video game sales data across platforms, genres, and publishers</p>
+        </div>
+        <div class="stats-cards">
+            <div class="stat-card">
+                <div class="stat-icon">🎯</div>
+                <div class="stat-info">
+                    <span class="stat-value">{{ total_games }}</span>
+                    <span class="stat-label">Total Games</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">💰</div>
+                <div class="stat-info">
+                    <span class="stat-value">{{ total_sales }}M</span>
+                    <span class="stat-label">Units Sold</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🏆</div>
+                <div class="stat-info">
+                    <span class="stat-value">{{ top_platform }}</span>
+                    <span class="stat-label">Top Platform</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🎭</div>
+                <div class="stat-info">
+                    <span class="stat-value">{{ top_genre }}</span>
+                    <span class="stat-label">Popular Genre</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Filters Section -->
+        <section class="filters-section">
+            <h2>🔍 Filter Games</h2>
+            <form class="filters-form" method="GET" action="/">
+                <div class="filter-group">
+                    <label for="search">Search</label>
+                    <input type="text" id="search" name="search" placeholder="Game name..." value="{{ current_search }}">
+                </div>
+                <div class="filter-group">
+                    <label for="platform">Platform</label>
+                    <select id="platform" name="platform">
+                        <option value="">All Platforms</option>
+                        {% for p in platforms %}
+                        <option value="{{ p }}" {% if current_platform == p %}selected{% endif %}>{{ p }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="genre">Genre</label>
+                    <select id="genre" name="genre">
+                        <option value="">All Genres</option>
+                        {% for g in genres %}
+                        <option value="{{ g }}" {% if current_genre == g %}selected{% endif %}>{{ g }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="year">Year</label>
+                    <select id="year" name="year">
+                        <option value="">All Years</option>
+                        {% for y in years %}
+                        <option value="{{ y }}" {% if current_year == y|string %}selected{% endif %}>{{ y }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <button type="submit" class="filter-btn">Apply Filters</button>
+                <a href="/" class="reset-btn">Reset</a>
+            </form>
+            <p class="result-count">Showing {{ result_count }} games</p>
+        </section>
+
+        <!-- Games Grid -->
+        <section class="games-section">
+            <h2>🎮 Game Library</h2>
+            <div class="games-grid">
+                {% for game in games %}
+                <a href="/game/{{ game.game_id }}" class="game-card">
+                    <div class="game-cover-container" data-genre="{{ game.Genre|lower }}">
+                        <img src="{{ url_for('static', filename=game.cover_image) }}" 
+                             alt="{{ game.Name }}" 
+                             class="game-cover"
+                             onerror="this.src='{{ url_for('static', filename='images/covers/no_image.svg') }}'">
+                        <span class="genre-badge-overlay">
+                            {% if game.Genre == 'Action' %}⚔️
+                            {% elif game.Genre == 'Sports' %}⚽
+                            {% elif game.Genre == 'Shooter' %}🔫
+                            {% elif game.Genre == 'Role-Playing' %}🧙
+                            {% elif game.Genre == 'Platform' %}🍄
+                            {% elif game.Genre == 'Racing' %}🏎️
+                            {% elif game.Genre == 'Fighting' %}🥊
+                            {% elif game.Genre == 'Simulation' %}🏠
+                            {% elif game.Genre == 'Puzzle' %}🧩
+                            {% elif game.Genre == 'Misc' %}🎲
+                            {% elif game.Genre == 'Strategy' %}♟️
+                            {% elif game.Genre == 'Adventure' %}🗺️
+                            {% else %}🎮
+                            {% endif %}
+                        </span>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">{{ game.Name[:35] }}{% if game.Name|length > 35 %}...{% endif %}</h3>
+                        <div class="game-meta">
+                            <span class="platform-badge">{{ game.Platform }}</span>
+                            <span class="year-badge">{{ game.Year }}</span>
+                        </div>
+                        <div class="game-genre">{{ game.Genre }}</div>
+                        <div class="game-sales">
+                            <span class="sales-icon">💰</span>
+                            <span class="sales-value">{{ "%.2f"|format(game.Global_Sales) }}M</span>
+                        </div>
+                    </div>
+                </a>
+                {% endfor %}
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>📊 Video Game Sales Analysis Project</p>
+            <p>Data Source: Kaggle VGSales Dataset | Built with Python, Pandas & Flask</p>
+        </div>
+    </footer>
+</body>
+</html>

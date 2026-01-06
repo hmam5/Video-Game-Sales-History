@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ game.Name }} | GameStats</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="logo">🎮</span>
+            <span class="brand-text">GameStats</span>
+        </div>
+        <div class="nav-links">
+            <a href="/" class="nav-link">Home</a>
+            <a href="/stats" class="nav-link">Statistics</a>
+        </div>
+    </nav>
+
+    <!-- Game Detail Content -->
+    <main class="container game-detail-page">
+        <!-- Back Button -->
+        <a href="/" class="back-btn">← Back to Games</a>
+
+        <!-- Game Header -->
+        <section class="game-header">
+            <div class="game-cover-large-container">
+                <img src="{{ url_for('static', filename=game.cover_image) }}" 
+                     alt="{{ game.Name }}" 
+                     class="game-cover-large"
+                     onerror="this.src='{{ url_for('static', filename='images/covers/no_image.svg') }}'">
+                <span class="genre-badge-large">
+                    {% if game.Genre == 'Action' %}⚔️
+                    {% elif game.Genre == 'Sports' %}⚽
+                    {% elif game.Genre == 'Shooter' %}🔫
+                    {% elif game.Genre == 'Role-Playing' %}🧙
+                    {% elif game.Genre == 'Platform' %}🍄
+                    {% elif game.Genre == 'Racing' %}🏎️
+                    {% elif game.Genre == 'Fighting' %}🥊
+                    {% elif game.Genre == 'Simulation' %}🏠
+                    {% elif game.Genre == 'Puzzle' %}🧩
+                    {% elif game.Genre == 'Misc' %}🎲
+                    {% elif game.Genre == 'Strategy' %}♟️
+                    {% elif game.Genre == 'Adventure' %}🗺️
+                    {% else %}🎮
+                    {% endif %}
+                </span>
+            </div>
+            <div class="game-header-info">
+                <h1 class="game-title-large">{{ game.Name }}</h1>
+                <div class="game-badges">
+                    <span class="badge platform">{{ game.Platform }}</span>
+                    <span class="badge genre">{{ game.Genre }}</span>
+                    <span class="badge year">{{ game.Year }}</span>
+                </div>
+                <p class="game-publisher">Published by <strong>{{ game.Publisher }}</strong></p>
+            </div>
+        </section>
+
+        <!-- Sales Breakdown -->
+        <section class="sales-section">
+            <h2>💰 Sales Breakdown</h2>
+            <div class="sales-grid">
+                <div class="sales-card global">
+                    <div class="sales-card-icon">🌍</div>
+                    <div class="sales-card-info">
+                        <span class="sales-card-value">{{ "%.2f"|format(game.Global_Sales) }}M</span>
+                        <span class="sales-card-label">Global Sales</span>
+                    </div>
+                    <div class="sales-bar" style="--percent: 100%;"></div>
+                </div>
+                <div class="sales-card na">
+                    <div class="sales-card-icon">🇺🇸</div>
+                    <div class="sales-card-info">
+                        <span class="sales-card-value">{{ "%.2f"|format(game.NA_Sales) }}M</span>
+                        <span class="sales-card-label">North America</span>
+                    </div>
+                    <div class="sales-bar" style="--percent: {{ (game.NA_Sales / game.Global_Sales * 100)|round }}%;"></div>
+                </div>
+                <div class="sales-card eu">
+                    <div class="sales-card-icon">🇪🇺</div>
+                    <div class="sales-card-info">
+                        <span class="sales-card-value">{{ "%.2f"|format(game.EU_Sales) }}M</span>
+                        <span class="sales-card-label">Europe</span>
+                    </div>
+                    <div class="sales-bar" style="--percent: {{ (game.EU_Sales / game.Global_Sales * 100)|round }}%;"></div>
+                </div>
+                <div class="sales-card jp">
+                    <div class="sales-card-icon">🇯🇵</div>
+                    <div class="sales-card-info">
+                        <span class="sales-card-value">{{ "%.2f"|format(game.JP_Sales) }}M</span>
+                        <span class="sales-card-label">Japan</span>
+                    </div>
+                    <div class="sales-bar" style="--percent: {{ (game.JP_Sales / game.Global_Sales * 100)|round }}%;"></div>
+                </div>
+                <div class="sales-card other">
+                    <div class="sales-card-icon">🌏</div>
+                    <div class="sales-card-info">
+                        <span class="sales-card-value">{{ "%.2f"|format(game.Other_Sales) }}M</span>
+                        <span class="sales-card-label">Other Regions</span>
+                    </div>
+                    <div class="sales-bar" style="--percent: {{ (game.Other_Sales / game.Global_Sales * 100)|round }}%;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Game Details -->
+        <section class="details-section">
+            <h2>📋 Game Details</h2>
+            <div class="details-grid">
+                <div class="detail-item">
+                    <span class="detail-label">Rank</span>
+                    <span class="detail-value">#{{ game.Rank }}</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Platform</span>
+                    <span class="detail-value">{{ game.Platform }}</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Genre</span>
+                    <span class="detail-value">{{ game.Genre }}</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Release Year</span>
+                    <span class="detail-value">{{ game.Year }}</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Publisher</span>
+                    <span class="detail-value">{{ game.Publisher }}</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Total Sales</span>
+                    <span class="detail-value">{{ "%.2f"|format(game.Global_Sales) }} Million Units</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Similar Games -->
+        {% if similar_games %}
+        <section class="related-section">
+            <h2>🎭 Similar {{ game.Genre }} Games</h2>
+            <div class="related-grid">
+                {% for sg in similar_games %}
+                <a href="/game/{{ sg.game_id }}" class="related-card">
+                    <div class="related-icon">
+                        {% if sg.Genre == 'Action' %}⚔️
+                        {% elif sg.Genre == 'Sports' %}⚽
+                        {% elif sg.Genre == 'Shooter' %}🔫
+                        {% elif sg.Genre == 'Role-Playing' %}🧙
+                        {% elif sg.Genre == 'Platform' %}🍄
+                        {% elif sg.Genre == 'Racing' %}🏎️
+                        {% elif sg.Genre == 'Fighting' %}🥊
+                        {% elif sg.Genre == 'Simulation' %}🏠
+                        {% elif sg.Genre == 'Puzzle' %}🧩
+                        {% elif sg.Genre == 'Misc' %}🎲
+                        {% elif sg.Genre == 'Strategy' %}♟️
+                        {% else %}🎮
+                        {% endif %}
+                    </div>
+                    <div class="related-info">
+                        <span class="related-title">{{ sg.Name[:25] }}{% if sg.Name|length > 25 %}...{% endif %}</span>
+                        <span class="related-meta">{{ sg.Platform }} • {{ sg.Year }}</span>
+                        <span class="related-sales">{{ "%.2f"|format(sg.Global_Sales) }}M sold</span>
+                    </div>
+                </a>
+                {% endfor %}
+            </div>
+        </section>
+        {% endif %}
+
+        <!-- Same Publisher -->
+        {% if same_publisher %}
+        <section class="related-section">
+            <h2>🏢 More from {{ game.Publisher }}</h2>
+            <div class="related-grid">
+                {% for sp in same_publisher %}
+                <a href="/game/{{ sp.game_id }}" class="related-card">
+                    <div class="related-icon">
+                        {% if sp.Genre == 'Action' %}⚔️
+                        {% elif sp.Genre == 'Sports' %}⚽
+                        {% elif sp.Genre == 'Shooter' %}🔫
+                        {% elif sp.Genre == 'Role-Playing' %}🧙
+                        {% elif sp.Genre == 'Platform' %}🍄
+                        {% elif sp.Genre == 'Racing' %}🏎️
+                        {% elif sp.Genre == 'Fighting' %}🥊
+                        {% elif sp.Genre == 'Simulation' %}🏠
+                        {% elif sp.Genre == 'Puzzle' %}🧩
+                        {% elif sp.Genre == 'Misc' %}🎲
+                        {% elif sp.Genre == 'Strategy' %}♟️
+                        {% else %}🎮
+                        {% endif %}
+                    </div>
+                    <div class="related-info">
+                        <span class="related-title">{{ sp.Name[:25] }}{% if sp.Name|length > 25 %}...{% endif %}</span>
+                        <span class="related-meta">{{ sp.Platform }} • {{ sp.Year }}</span>
+                        <span class="related-sales">{{ "%.2f"|format(sp.Global_Sales) }}M sold</span>
+                    </div>
+                </a>
+                {% endfor %}
+            </div>
+        </section>
+        {% endif %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>📊 Video Game Sales Analysis Project</p>
+            <p>Data Source: Kaggle VGSales Dataset | Built with Python, Pandas & Flask</p>
+        </div>
+    </footer>
+</body>
+</html>

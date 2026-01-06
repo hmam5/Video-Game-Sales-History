@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📊 Statistics | GameStats</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="logo">🎮</span>
+            <span class="brand-text">GameStats</span>
+        </div>
+        <div class="nav-links">
+            <a href="/" class="nav-link">Home</a>
+            <a href="/stats" class="nav-link active">Statistics</a>
+        </div>
+    </nav>
+
+    <!-- Stats Header -->
+    <header class="stats-hero">
+        <div class="hero-content">
+            <h1>📊 Sales Statistics & Insights</h1>
+            <p>Comprehensive analysis of video game sales data across platforms, genres, and regions</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container stats-page">
+        
+        <!-- Overview Stats -->
+        <section class="overview-section">
+            <h2>📈 Overview</h2>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <div class="overview-icon">🎮</div>
+                    <div class="overview-value">{{ total_games }}</div>
+                    <div class="overview-label">Total Games</div>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">💰</div>
+                    <div class="overview-value">{{ total_sales }}M</div>
+                    <div class="overview-label">Total Sales</div>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">📊</div>
+                    <div class="overview-value">{{ avg_sales }}M</div>
+                    <div class="overview-label">Average Sales</div>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">📉</div>
+                    <div class="overview-value">{{ median_sales }}M</div>
+                    <div class="overview-label">Median Sales</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Regional Sales -->
+        <section class="regional-section">
+            <h2>🌍 Regional Sales Breakdown</h2>
+            <div class="regional-grid">
+                <div class="regional-card">
+                    <div class="regional-flag">🇺🇸</div>
+                    <div class="regional-name">North America</div>
+                    <div class="regional-value">{{ regional_sales.NA }}M</div>
+                    <div class="regional-bar">
+                        <div class="regional-fill na" style="width: {{ (regional_sales.NA / total_sales * 100)|round }}%;"></div>
+                    </div>
+                    <div class="regional-percent">{{ ((regional_sales.NA / total_sales) * 100)|round(1) }}%</div>
+                </div>
+                <div class="regional-card">
+                    <div class="regional-flag">🇪🇺</div>
+                    <div class="regional-name">Europe</div>
+                    <div class="regional-value">{{ regional_sales.EU }}M</div>
+                    <div class="regional-bar">
+                        <div class="regional-fill eu" style="width: {{ (regional_sales.EU / total_sales * 100)|round }}%;"></div>
+                    </div>
+                    <div class="regional-percent">{{ ((regional_sales.EU / total_sales) * 100)|round(1) }}%</div>
+                </div>
+                <div class="regional-card">
+                    <div class="regional-flag">🇯🇵</div>
+                    <div class="regional-name">Japan</div>
+                    <div class="regional-value">{{ regional_sales.JP }}M</div>
+                    <div class="regional-bar">
+                        <div class="regional-fill jp" style="width: {{ (regional_sales.JP / total_sales * 100)|round }}%;"></div>
+                    </div>
+                    <div class="regional-percent">{{ ((regional_sales.JP / total_sales) * 100)|round(1) }}%</div>
+                </div>
+                <div class="regional-card">
+                    <div class="regional-flag">🌏</div>
+                    <div class="regional-name">Other Regions</div>
+                    <div class="regional-value">{{ regional_sales.Other }}M</div>
+                    <div class="regional-bar">
+                        <div class="regional-fill other" style="width: {{ (regional_sales.Other / total_sales * 100)|round }}%;"></div>
+                    </div>
+                    <div class="regional-percent">{{ ((regional_sales.Other / total_sales) * 100)|round(1) }}%</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Platform Stats -->
+        <section class="chart-section">
+            <h2>🎯 Top Platforms by Sales</h2>
+            <div class="bar-chart">
+                {% for platform, sales in platform_stats.items() %}
+                <div class="bar-row">
+                    <div class="bar-label">{{ platform }}</div>
+                    <div class="bar-container">
+                        <div class="bar-fill platform-bar" style="width: {{ (sales / platform_stats.values()|list|first * 100)|round }}%;"></div>
+                    </div>
+                    <div class="bar-value">{{ "%.1f"|format(sales) }}M</div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+
+        <!-- Genre Stats -->
+        <section class="chart-section">
+            <h2>🎭 Sales by Genre</h2>
+            <div class="bar-chart">
+                {% for genre, sales in genre_stats.items() %}
+                <div class="bar-row">
+                    <div class="bar-label">
+                        {% if genre == 'Action' %}⚔️
+                        {% elif genre == 'Sports' %}⚽
+                        {% elif genre == 'Shooter' %}🔫
+                        {% elif genre == 'Role-Playing' %}🧙
+                        {% elif genre == 'Platform' %}🍄
+                        {% elif genre == 'Racing' %}🏎️
+                        {% elif genre == 'Fighting' %}🥊
+                        {% elif genre == 'Simulation' %}🏠
+                        {% elif genre == 'Puzzle' %}🧩
+                        {% elif genre == 'Misc' %}🎲
+                        {% elif genre == 'Strategy' %}♟️
+                        {% else %}🎮
+                        {% endif %}
+                        {{ genre }}
+                    </div>
+                    <div class="bar-container">
+                        <div class="bar-fill genre-bar" style="width: {{ (sales / genre_stats.values()|list|first * 100)|round }}%;"></div>
+                    </div>
+                    <div class="bar-value">{{ "%.1f"|format(sales) }}M</div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+
+        <!-- Publisher Stats -->
+        <section class="chart-section">
+            <h2>🏢 Top Publishers</h2>
+            <div class="publisher-table">
+                <div class="table-header">
+                    <span>Publisher</span>
+                    <span>Games</span>
+                    <span>Total Sales</span>
+                    <span>Avg per Game</span>
+                </div>
+                {% for publisher, data in publisher_stats.items() %}
+                <div class="table-row">
+                    <span class="publisher-name">{{ publisher }}</span>
+                    <span class="publisher-games">{{ data.Games }}</span>
+                    <span class="publisher-sales">{{ "%.1f"|format(data.Global_Sales) }}M</span>
+                    <span class="publisher-avg">{{ "%.2f"|format(data.Global_Sales / data.Games) }}M</span>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+
+        <!-- Key Insights -->
+        <section class="insights-section">
+            <h2>💡 Key Insights</h2>
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <div class="insight-icon">🏆</div>
+                    <div class="insight-title">Market Leader</div>
+                    <p>Nintendo dominates the gaming market with both the highest total sales and best average sales per game, indicating strong brand loyalty and quality titles.</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-icon">🌎</div>
+                    <div class="insight-title">Regional Preferences</div>
+                    <p>North America leads in sales volume, while Japan shows stronger preference for Role-Playing games compared to Western markets.</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-icon">📈</div>
+                    <div class="insight-title">Genre Trends</div>
+                    <p>Action and Sports genres consistently perform well across all decades, while Shooter games saw significant growth in the 2010s.</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-icon">📊</div>
+                    <div class="insight-title">Sales Distribution</div>
+                    <p>The large gap between mean and median sales indicates a few blockbuster titles drive most revenue, following a long-tail distribution.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>📊 Video Game Sales Analysis Project</p>
+            <p>Data Source: Kaggle VGSales Dataset | Built with Python, Pandas & Flask</p>
+        </div>
+    </footer>
+</body>
+</html>
